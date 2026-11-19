@@ -61,26 +61,26 @@
 
     <!-- CABEÇALHO FIXO -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-wrap items-center justify-between gap-3 py-3.5">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 sm:gap-3 py-2.5 sm:py-3.5">
 
                 <!-- Identidade da Marca -->
-                <a href="#" onclick="resetAllFilters(event)" class="flex items-center gap-3 group focus:outline-none">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-900 to-slate-800 text-white flex items-center justify-center shadow-sm group-hover:scale-[1.02] transition-transform shrink-0">
-                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <a href="#" onclick="resetAllFilters(event)" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-slate-900 to-slate-800 text-white flex items-center justify-center shadow-sm group-hover:scale-[1.02] transition-transform shrink-0">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                         </svg>
                     </div>
                     <div class="flex flex-col">
                         <span class="text-sm sm:text-base font-bold tracking-tight text-slate-900 leading-none">FRANCAL</span>
-                        <span class="text-[10px] text-slate-400 font-semibold tracking-widest uppercase mt-1">Catálogo Digital</span>
+                        <span class="text-[9px] sm:text-[10px] text-slate-400 font-semibold tracking-widest uppercase mt-0.5 sm:mt-1">Catálogo Digital</span>
                     </div>
                 </a>
 
                 <!-- Campo de Pesquisa -->
                 <div class="order-3 lg:order-2 w-full lg:w-[440px] relative">
                     <div class="relative flex items-center">
-                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                         </svg>
                         <input
@@ -88,13 +88,13 @@
                             id="search-input"
                             placeholder="Buscar por nome, referência ou código..."
                             autocomplete="off"
-                            class="w-full pl-10 pr-9 py-2.5 bg-slate-100/80 hover:bg-slate-100 focus:bg-white text-sm text-slate-900 placeholder-slate-400 rounded-xl border border-transparent focus:border-slate-300 focus:ring-4 focus:ring-slate-900/5 outline-none transition-all"
+                            class="w-full pl-9 sm:pl-10 pr-8 sm:pr-9 py-2 sm:py-2.5 bg-slate-100/80 hover:bg-slate-100 focus:bg-white text-xs sm:text-sm text-slate-900 placeholder-slate-400 rounded-xl border border-transparent focus:border-slate-300 focus:ring-4 focus:ring-slate-900/5 outline-none transition-all"
                         >
                         <button
                             id="clear-search-btn"
                             type="button"
                             aria-label="Limpar busca"
-                            class="hidden absolute right-2.5 p-1 text-slate-400 hover:text-slate-700 rounded-lg transition-colors"
+                            class="hidden absolute right-2 sm:right-2.5 p-1 text-slate-400 hover:text-slate-700 rounded-lg transition-colors"
                         >
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
@@ -104,13 +104,13 @@
                 </div>
 
                 <!-- Seletor de Catálogo + Filtros Avançados -->
-                <div class="order-2 lg:order-3 flex items-center gap-2">
-                    <div class="inline-flex p-1 bg-slate-100 rounded-xl border border-slate-200/70">
+                <div class="order-2 lg:order-3 flex items-center gap-1.5 sm:gap-2">
+                    <div class="inline-flex p-0.5 sm:p-1 bg-slate-100 rounded-xl border border-slate-200/70">
                         <button
                             type="button"
                             id="tab-calcados"
                             onclick="switchCatalogType('calcados')"
-                            class="px-3.5 py-1.5 text-xs font-semibold rounded-lg transition-all"
+                            class="px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold rounded-lg transition-all"
                         >
                             Calçados
                         </button>
@@ -118,7 +118,7 @@
                             type="button"
                             id="tab-alimentos"
                             onclick="switchCatalogType('alimentos')"
-                            class="px-3.5 py-1.5 text-xs font-medium rounded-lg transition-all"
+                            class="px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium rounded-lg transition-all"
                         >
                             Alimentos
                         </button>
@@ -129,7 +129,7 @@
                         id="toggle-advanced-btn"
                         onclick="toggleAdvancedFilters()"
                         title="Filtros de Preço e Grade"
-                        class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 rounded-xl shadow-2xs transition-all active:scale-[0.98]"
+                        class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-xs font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 rounded-xl shadow-2xs transition-all active:scale-[0.98]"
                     >
                         <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
@@ -141,20 +141,20 @@
             </div>
 
             <!-- Painel de Filtros Extras -->
-            <div id="advanced-filters-panel" class="hidden pb-3.5 pt-2 border-t border-slate-100">
-                <div class="flex flex-wrap items-center gap-5 text-xs">
+            <div id="advanced-filters-panel" class="hidden pb-3 pt-2 border-t border-slate-100">
+                <div class="flex flex-wrap items-center gap-4 sm:gap-5 text-xs">
                     <div id="size-filter-group" class="flex items-center gap-2">
-                        <span class="font-semibold text-slate-500 uppercase tracking-wider text-[11px]">Grade:</span>
-                        <input type="number" id="tam-min" placeholder="Mín" oninput="applyExtraFilters()" class="w-16 px-2.5 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
+                        <span class="font-semibold text-slate-500 uppercase tracking-wider text-[10px] sm:text-[11px]">Grade:</span>
+                        <input type="number" id="tam-min" placeholder="Mín" oninput="applyExtraFilters()" class="w-14 sm:w-16 px-2 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
                         <span class="text-slate-400">até</span>
-                        <input type="number" id="tam-max" placeholder="Máx" oninput="applyExtraFilters()" class="w-16 px-2.5 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
+                        <input type="number" id="tam-max" placeholder="Máx" oninput="applyExtraFilters()" class="w-14 sm:w-16 px-2 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
                     </div>
 
                     <div class="flex items-center gap-2">
-                        <span class="font-semibold text-slate-500 uppercase tracking-wider text-[11px]">Preço (R$):</span>
-                        <input type="number" id="preco-min" placeholder="Mín" step="0.01" oninput="applyExtraFilters()" class="w-20 px-2.5 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
+                        <span class="font-semibold text-slate-500 uppercase tracking-wider text-[10px] sm:text-[11px]">Preço (R$):</span>
+                        <input type="number" id="preco-min" placeholder="Mín" step="0.01" oninput="applyExtraFilters()" class="w-16 sm:w-20 px-2 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
                         <span class="text-slate-400">até</span>
-                        <input type="number" id="preco-max" placeholder="Máx" step="0.01" oninput="applyExtraFilters()" class="w-20 px-2.5 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
+                        <input type="number" id="preco-max" placeholder="Máx" step="0.01" oninput="applyExtraFilters()" class="w-16 sm:w-20 px-2 py-1.5 bg-slate-50 focus:bg-white rounded-lg border border-slate-200 text-slate-900 outline-none focus:border-slate-400">
                     </div>
                 </div>
             </div>
@@ -162,27 +162,27 @@
     </header>
 
     <!-- CONTEÚDO PRINCIPAL -->
-    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-24">
+    <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-7 pb-24">
 
         <!-- Título e Contador -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-5 border-b border-slate-200/80">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-3 pb-3.5 sm:pb-5 border-b border-slate-200/80">
             <div>
-                <h1 id="catalog-heading" class="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Catálogo de Calçados</h1>
-                <p class="text-xs sm:text-sm text-slate-500 mt-1">Consulte modelos, grades disponíveis e códigos para pedido.</p>
+                <h1 id="catalog-heading" class="text-lg sm:text-2xl font-bold tracking-tight text-slate-900">Catálogo de Calçados</h1>
+                <p class="text-[11px] sm:text-sm text-slate-500 mt-0.5 sm:mt-1">Consulte modelos, grades disponíveis e códigos para pedido.</p>
             </div>
-            <div class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 bg-white px-3.5 py-1.5 rounded-full border border-slate-200/80 shadow-2xs self-start sm:self-auto">
+            <div class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-medium text-slate-600 bg-white px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full border border-slate-200/80 shadow-2xs self-start sm:self-auto">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                 <span>Exibindo <strong id="product-count" class="text-slate-900 font-semibold">0</strong> produtos</span>
             </div>
         </div>
 
         <!-- Barra de Categorias -->
-        <div class="py-4 flex items-center justify-between gap-4">
-            <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 w-full"></div>
+        <div class="py-2.5 sm:py-4 flex items-center justify-between gap-4">
+            <div id="category-filters" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-1 w-full"></div>
         </div>
 
-        <!-- Grade de Produtos -->
-        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 lg:gap-6 mt-2"></div>
+        <!-- Grade de Produtos: 3 colunas compactas no mobile, mantém sm/md/lg originais -->
+        <div id="product-grid" class="grid grid-cols-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-5 lg:gap-6 mt-1 sm:mt-2"></div>
 
         <!-- Estado Vazio -->
         <div id="empty-state" class="hidden py-16 px-4 text-center bg-white rounded-2xl border border-slate-200/80 shadow-card mt-4">
@@ -209,17 +209,17 @@
         type="button"
         id="floating-fav-btn"
         onclick="openFavoritesReport()"
-        class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-30 inline-flex items-center gap-2.5 px-5 py-3 bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold rounded-full shadow-xl border border-slate-700/70 transition-all active:scale-95"
+        class="hidden fixed bottom-5 sm:bottom-6 left-1/2 -translate-x-1/2 z-30 inline-flex items-center gap-2 px-4 py-2.5 sm:px-5 sm:py-3 bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold rounded-full shadow-xl border border-slate-700/70 transition-all active:scale-95 whitespace-nowrap"
     >
-        <svg class="w-4 h-4 fill-rose-500 text-rose-500" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 fill-rose-500 text-rose-500 shrink-0" viewBox="0 0 24 24">
             <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
         </svg>
         <span>Ver Selecionados (<span id="floating-fav-count">0</span>)</span>
     </button>
 
     <!-- RODAPÉ -->
-    <footer class="bg-white border-t border-slate-200/80 py-6 mt-auto">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+    <footer class="bg-white border-t border-slate-200/80 py-5 sm:py-6 mt-auto">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs text-slate-500">
             <div class="flex items-center gap-2">
                 <span class="font-bold text-slate-800">FRANCAL DISTRIBUIDORA</span>
                 <span>•</span>
@@ -289,7 +289,7 @@
             <div class="flex items-start justify-between gap-3 pb-3.5 border-b border-slate-100">
                 <div>
                     <h2 class="text-base font-bold text-slate-900">Itens Selecionados (Favoritos)</h2>
-                    <p class="text-xs text-slate-500 mt-0.5">Resumo dos códigos e produtos marcados neste catálogo.</p>
+                    <p class="text-xs text-slate-500 mt-0.5">Resumo dos códigos, quantidades e produtos marcados neste catálogo.</p>
                 </div>
                 <button type="button" onclick="closeFavoritesReport()" class="p-1.5 text-slate-400 hover:text-slate-800 rounded-lg hover:bg-slate-100">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -380,13 +380,13 @@
             const sizeGroup = document.getElementById('size-filter-group');
 
             if (state.catalogType === 'calcados') {
-                tabCalc.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-xs transition-all";
-                tabAlim.className = "px-3.5 py-1.5 text-xs font-medium rounded-lg text-slate-500 hover:text-slate-900 transition-all";
+                tabCalc.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-xs transition-all";
+                tabAlim.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium rounded-lg text-slate-500 hover:text-slate-900 transition-all";
                 heading.textContent = "Catálogo de Calçados";
                 sizeGroup.classList.remove('hidden');
             } else {
-                tabAlim.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-xs transition-all";
-                tabCalc.className = "px-3.5 py-1.5 text-xs font-medium rounded-lg text-slate-500 hover:text-slate-900 transition-all";
+                tabAlim.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-xs transition-all";
+                tabCalc.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium rounded-lg text-slate-500 hover:text-slate-900 transition-all";
                 heading.textContent = "Catálogo de Alimentos";
                 sizeGroup.classList.add('hidden');
             }
@@ -419,7 +419,7 @@
                 const isActive = !state.onlyFavorites && state.selectedCategory === cat;
                 const btn = document.createElement('button');
                 btn.type = 'button';
-                btn.className = `px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide whitespace-nowrap transition-all border cursor-pointer select-none ${
+                btn.className = `px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-semibold tracking-wide whitespace-nowrap transition-all border cursor-pointer select-none ${
                     isActive
                         ? "bg-slate-900 text-white border-slate-900 shadow-xs"
                         : "bg-white text-slate-600 border-slate-200/90 hover:border-slate-300 hover:text-slate-900"
@@ -431,73 +431,73 @@
 
             const favInCurrentType = productsInType.filter(p => state.favorites.includes(p.id)).length;
             const divider = document.createElement('div');
-            divider.className = "h-4 w-[1px] bg-slate-200 mx-1 shrink-0";
+            divider.className = "h-4 w-[1px] bg-slate-200 mx-0.5 sm:mx-1 shrink-0";
             categoryFiltersEl.appendChild(divider);
 
             const favBtn = document.createElement('button');
             favBtn.type = 'button';
-            favBtn.className = `inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide whitespace-nowrap transition-all border cursor-pointer select-none ${
+            favBtn.className = `inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-semibold tracking-wide whitespace-nowrap transition-all border cursor-pointer select-none ${
                 state.onlyFavorites
-                    ? "bg-rose-50 text-rose-700 border-rose-200 shadow-2xs"
-                    : "bg-white text-slate-600 border-slate-200/90 hover:border-slate-300 hover:text-slate-900"
+                    ? "bg-rose-600 text-white border-rose-600 shadow-xs"
+                    : "bg-white text-slate-700 border-slate-200/90 hover:border-rose-300 hover:text-rose-600"
             }`;
             favBtn.innerHTML = `
-                <svg class="w-3.5 h-3.5 ${state.onlyFavorites ? 'fill-rose-500 text-rose-500' : 'text-slate-400'}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                <svg class="w-3.5 h-3.5 ${state.onlyFavorites ? 'fill-white text-white' : 'fill-rose-500 text-rose-500'}" viewBox="0 0 24 24">
+                    <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                 </svg>
-                <span>FAVORITOS${favInCurrentType > 0 ? ` (${favInCurrentType})` : ''}</span>
+                <span>Favoritos (${favInCurrentType})</span>
             `;
-            favBtn.onclick = toggleFavoritesFilter;
+            favBtn.onclick = () => {
+                state.onlyFavorites = !state.onlyFavorites;
+                renderProducts();
+            };
             categoryFiltersEl.appendChild(favBtn);
-
-            const hasActiveFilter = state.selectedCategory !== 'TODOS' || state.onlyFavorites || state.searchQuery !== '' ||
-                                    state.tamMin !== null || state.tamMax !== null || state.precoMin !== null || state.precoMax !== null;
-            if (hasActiveFilter) {
-                const clearBtn = document.createElement('button');
-                clearBtn.type = 'button';
-                clearBtn.className = "px-2.5 py-1.5 text-xs font-medium text-slate-400 hover:text-slate-800 whitespace-nowrap transition-colors";
-                clearBtn.textContent = "Limpar";
-                clearBtn.onclick = () => resetAllFilters();
-                categoryFiltersEl.appendChild(clearBtn);
-            }
         }
 
-        function normalizeText(str) {
-            return String(str || '').toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        function selectCategory(cat) {
+            state.onlyFavorites = false;
+            state.selectedCategory = cat;
+            renderProducts();
+        }
+
+        function matchesFilters(prod) {
+            if (prod.tipo !== state.catalogType) return false;
+            if (state.onlyFavorites && !state.favorites.includes(prod.id)) return false;
+            if (!state.onlyFavorites && state.selectedCategory !== 'TODOS' && prod.aba !== state.selectedCategory) return false;
+
+            if (state.precoMin !== null && prod.precoFloat < state.precoMin) return false;
+            if (state.precoMax !== null && prod.precoFloat > state.precoMax) return false;
+
+            if (prod.tipo === 'calcados' && (state.tamMin !== null || state.tamMax !== null)) {
+                const hasMatchingSize = prod.itens.some(item => {
+                    const numTam = parseFloat(item.t);
+                    if (isNaN(numTam)) return false;
+                    if (state.tamMin !== null && numTam < state.tamMin) return false;
+                    if (state.tamMax !== null && numTam > state.tamMax) return false;
+                    return true;
+                });
+                if (!hasMatchingSize) return false;
+            }
+
+            if (state.searchQuery !== '') {
+                const q = state.searchQuery.toLowerCase();
+                const matchNome = (prod.nome || '').toLowerCase().includes(q);
+                const matchRef = (prod.ref || '').toLowerCase().includes(q);
+                const matchAba = (prod.aba || '').toLowerCase().includes(q);
+                const matchCod = prod.itens.some(item => String(item.c || '').toLowerCase().includes(q));
+                const matchTam = prod.itens.some(item => String(item.t || '').toLowerCase().includes(q));
+
+                if (!matchNome && !matchRef && !matchAba && !matchCod && !matchTam) return false;
+            }
+
+            return true;
         }
 
         function renderProducts() {
-            const query = normalizeText(state.searchQuery);
-
-            const filtered = CATALOG_PRODUCTS.filter(product => {
-                if (product.tipo !== state.catalogType) return false;
-                if (state.onlyFavorites && !state.favorites.includes(product.id)) return false;
-                if (!state.onlyFavorites && state.selectedCategory !== 'TODOS' && product.aba !== state.selectedCategory) return false;
-                if (state.precoMin !== null && product.precoFloat < state.precoMin) return false;
-                if (state.precoMax !== null && product.precoFloat > state.precoMax) return false;
-
-                if (state.catalogType === 'calcados' && (state.tamMin !== null || state.tamMax !== null)) {
-                    const hasMatchingSize = product.itens.some(item => {
-                        const numTam = parseFloat(String(item.t).replace(',', '.'));
-                        if (isNaN(numTam)) return false;
-                        if (state.tamMin !== null && numTam < state.tamMin) return false;
-                        if (state.tamMax !== null && numTam > state.tamMax) return false;
-                        return true;
-                    });
-                    if (!hasMatchingSize) return false;
-                }
-
-                if (query) {
-                    const codigos = product.itens.map(i => i.c).join(' ');
-                    const fullSearch = normalizeText(`${product.nome} ${product.ref} ${product.aba} ${codigos}`);
-                    if (!fullSearch.includes(query)) return false;
-                }
-
-                return true;
-            });
-
-            productCountEl.textContent = filtered.length;
             renderCategoryButtons();
+
+            const filtered = CATALOG_PRODUCTS.filter(matchesFilters);
+            productCountEl.textContent = filtered.length;
 
             if (filtered.length === 0) {
                 productGrid.innerHTML = '';
@@ -506,112 +506,255 @@
             }
 
             emptyStateEl.classList.add('hidden');
+            productGrid.innerHTML = filtered.map(prod => createProductCard(prod)).join('');
+        }
 
-            productGrid.innerHTML = filtered.map(product => {
-                const isFav = state.favorites.includes(product.id);
+        function createProductCard(prod) {
+            const isFav = state.favorites.includes(prod.id);
+            const isCalcados = prod.tipo === 'calcados';
+            const totalEstoque = prod.itens.reduce((acc, i) => acc + (parseInt(i.q) || 0), 0);
 
-                const estoqueBadges = product.itens.map(item => {
-                    if (product.tipo === 'calcados') {
-                        return `
-                            <div class="bg-slate-50/90 hover:bg-slate-100/80 border border-slate-200/70 rounded-xl px-1.5 py-2 text-center transition-colors">
-                                <span class="block text-[9px] font-medium text-slate-400 leading-none mb-1">#${item.c}</span>
-                                <span class="block text-xs font-bold text-slate-800 leading-none">${item.t}</span>
-                                <span class="block text-[10px] font-semibold text-emerald-600 leading-none mt-1">${item.q} un</span>
-                            </div>
-                        `;
-                    } else {
-                        return `
-                            <div class="bg-slate-50/90 border border-slate-200/70 rounded-xl px-2.5 py-2 flex items-center justify-between col-span-full">
-                                <span class="text-[11px] font-medium text-slate-500">Cód: <strong class="text-slate-800">#${item.c}</strong></span>
-                                <span class="text-[11px] font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-md">${item.q} un</span>
-                            </div>
-                        `;
-                    }
+            const safeImg = escapeAttr(prod.imagem);
+            const safeNome = escapeHtml(prod.nome);
+            const safeRef = escapeHtml(prod.ref);
+            const safeAba = escapeHtml(prod.aba);
+            const safePreco = escapeHtml(prod.precoTexto);
+
+            const variantesHtml = isCalcados
+                ? prod.itens.map(item => {
+                    const q = parseInt(item.q) || 0;
+                    const estoqueClass = q > 0
+                        ? "bg-slate-50 text-slate-700 border-slate-200/90"
+                        : "bg-slate-50/50 text-slate-400 border-slate-100 line-through";
+                    return `
+                        <div class="inline-flex items-center gap-1 px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-md border text-[10px] sm:text-[11px] font-medium ${estoqueClass}" title="Tamanho: ${escapeAttr(item.t)} | Código: ${escapeAttr(item.c)} | Qtde: ${q}">
+                            <span class="font-bold text-slate-900">${escapeHtml(item.t)}</span>
+                            <span class="text-slate-300">•</span>
+                            <span class="font-mono text-[9px] sm:text-[10px] text-slate-500">${escapeHtml(item.c)}</span>
+                            <span class="text-slate-300">•</span>
+                            <span class="font-semibold text-[9px] sm:text-[10px] ${q > 0 ? 'text-emerald-700' : 'text-slate-400'}">${q}un</span>
+                        </div>
+                    `;
+                }).join('')
+                : prod.itens.map(item => {
+                    const q = parseInt(item.q) || 0;
+                    const estoqueClass = q > 0
+                        ? "bg-slate-50 text-slate-700 border-slate-200/90"
+                        : "bg-slate-50/50 text-slate-400 border-slate-100 line-through";
+                    return `
+                        <div class="inline-flex items-center gap-1 px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-md border text-[10px] sm:text-[11px] font-medium ${estoqueClass}" title="Código: ${escapeAttr(item.c)} | Qtde: ${q}">
+                            <span class="font-mono font-bold text-slate-900">${escapeHtml(item.c)}</span>
+                            <span class="text-slate-300">•</span>
+                            <span class="font-semibold text-[9px] sm:text-[10px] ${q > 0 ? 'text-emerald-700' : 'text-slate-400'}">${q}un</span>
+                        </div>
+                    `;
                 }).join('');
 
-                return `
-                    <article class="group bg-white rounded-2xl border border-slate-200/80 hover:border-slate-300 shadow-card hover:shadow-card-hover transition-all duration-300 flex flex-col overflow-hidden">
+            return `
+                <article class="group bg-white rounded-xl sm:rounded-2xl border border-slate-200/80 shadow-card hover:shadow-card-hover hover:border-slate-300/90 transition-all duration-200 flex flex-col overflow-hidden">
 
-                        <!-- Área da Foto com Fundo Branco Puro -->
-                        <div class="relative aspect-square w-full bg-white p-5 sm:p-6 flex items-center justify-center overflow-hidden border-b border-slate-100">
-                            <button
-                                type="button"
-                                onclick="toggleFavorite('${product.id}', event)"
-                                aria-label="${isFav ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}"
-                                class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-white/95 hover:bg-slate-50 border border-slate-200/80 flex items-center justify-center shadow-2xs transition-transform active:scale-90"
+                    <!-- Imagem: compacta no mobile (h-24 p-2), original no desktop (sm:h-60 sm:p-6) -->
+                    <div
+                        onclick="openLightbox('${prod.id}')"
+                        class="relative h-24 sm:h-60 w-full bg-cardImg flex items-center justify-center p-2 sm:p-6 cursor-zoom-in overflow-hidden border-b border-slate-100/80 select-none"
+                    >
+                        <img
+                            src="${safeImg}"
+                            alt="${safeNome}"
+                            loading="lazy"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x600/FFFFFF/94A3B8?text=SEM+FOTO';"
+                            class="max-h-full max-w-full object-contain group-hover:scale-[1.04] transition-transform duration-300"
+                        >
+
+                        <button
+                            type="button"
+                            onclick="event.stopPropagation(); toggleFavorite('${prod.id}')"
+                            aria-label="${isFav ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}"
+                            class="absolute top-1.5 right-1.5 sm:top-3 sm:right-3 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white/95 hover:bg-white border border-slate-200/80 shadow-2xs flex items-center justify-center transition-all active:scale-90"
+                        >
+                            <svg class="w-3 h-3 sm:w-4 sm:h-4 transition-colors ${isFav ? 'fill-rose-500 text-rose-500' : 'fill-none text-slate-400 hover:text-rose-500'}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Corpo do Card -->
+                    <div class="p-2 sm:p-4 flex-1 flex flex-col justify-between gap-2 sm:gap-3">
+                        <div>
+                            <div class="flex items-center justify-between gap-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                                <span class="truncate">${safeAba}</span>
+                                ${isCalcados && safeRef ? `<span class="hidden sm:inline text-slate-500 font-mono lowercase">ref: ${safeRef}</span>` : ''}
+                            </div>
+
+                            <h2
+                                onclick="openLightbox('${prod.id}')"
+                                class="mt-0.5 sm:mt-1 text-[11px] sm:text-sm font-semibold text-slate-900 leading-snug line-clamp-2 cursor-pointer hover:text-slate-600 transition-colors"
+                                title="${safeNome}"
                             >
-                                <svg class="w-4 h-4 transition-colors ${isFav ? 'fill-rose-500 text-rose-500' : 'text-slate-400 hover:text-rose-500'}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                                </svg>
+                                ${safeNome}
+                            </h2>
+
+                            <div class="mt-1 sm:mt-2 flex items-baseline justify-between gap-1">
+                                <span class="text-xs sm:text-base font-bold text-slate-900 tracking-tight">${safePreco}</span>
+                                <span class="hidden sm:inline text-[10px] font-semibold ${totalEstoque > 0 ? 'text-emerald-700 bg-emerald-50' : 'text-slate-400 bg-slate-100'} px-2 py-0.5 rounded-full">
+                                    Qtde: ${totalEstoque}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Grades / Códigos / Quantidades -->
+                        <div class="pt-1.5 sm:pt-2.5 border-t border-slate-100">
+                            <div class="flex items-center justify-between text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1 sm:mb-1.5">
+                                <span>${isCalcados ? 'Tam • Cód • Qtde' : 'Cód • Qtde'}</span>
+                                <span class="sm:hidden ${totalEstoque > 0 ? 'text-emerald-700' : 'text-slate-400'}">${totalEstoque}un</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1 sm:gap-1.5 max-h-14 sm:max-h-24 overflow-y-auto no-scrollbar">
+                                ${variantesHtml}
+                            </div>
+                        </div>
+                    </div>
+
+                </article>
+            `;
+        }
+
+        function toggleFavorite(id) {
+            const idx = state.favorites.indexOf(id);
+            if (idx > -1) {
+                state.favorites.splice(idx, 1);
+            } else {
+                state.favorites.push(id);
+            }
+            localStorage.setItem('francal_catalog_favorites', JSON.stringify(state.favorites));
+            updateFloatingFavButton();
+            renderProducts();
+        }
+
+        function updateFloatingFavButton() {
+            const btn = document.getElementById('floating-fav-btn');
+            const countEl = document.getElementById('floating-fav-count');
+            countEl.textContent = state.favorites.length;
+
+            if (state.favorites.length > 0) {
+                btn.classList.remove('hidden');
+            } else {
+                btn.classList.add('hidden');
+            }
+        }
+
+        function openFavoritesReport() {
+            const modal = document.getElementById('favorites-modal');
+            const listEl = document.getElementById('favorites-report-list');
+            const favProducts = CATALOG_PRODUCTS.filter(p => state.favorites.includes(p.id));
+
+            if (favProducts.length === 0) {
+                listEl.innerHTML = `<div class="py-8 text-center text-slate-400">Nenhum produto favoritado ainda. Clique no coração nos cards para selecionar.</div>`;
+            } else {
+                listEl.innerHTML = favProducts.map(p => {
+                    const totalQtde = p.itens.reduce((acc, i) => acc + (parseInt(i.q) || 0), 0);
+                    const resumoCodigos = p.itens.map(i =>
+                        p.tipo === 'calcados'
+                            ? `Tam ${i.t} (Cód ${i.c} | Qtde: ${i.q || 0})`
+                            : `Cód ${i.c} (Qtde: ${i.q || 0})`
+                    ).join(', ');
+                    return `
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-start justify-between gap-3">
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 truncate">${escapeHtml(p.nome)}</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(p.aba)} • <strong class="text-slate-800">${escapeHtml(p.precoTexto)}</strong> • <span class="font-semibold text-emerald-700">Total: ${totalQtde}un</span></div>
+                                <div class="text-[11px] font-mono text-slate-600 mt-1 break-words">${escapeHtml(resumoCodigos)}</div>
+                            </div>
+                            <button type="button" onclick="toggleFavorite('${p.id}'); openFavoritesReport();" class="text-rose-500 hover:text-rose-700 text-[11px] font-semibold shrink-0">
+                                Remover
                             </button>
-
-                            <span class="pointer-events-none absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity bg-white/95 text-slate-500 p-1.5 rounded-lg border border-slate-200/80 shadow-2xs hidden sm:flex">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
-                                </svg>
-                            </span>
-
-                            <img
-                                src="${product.imagem}"
-                                alt="${product.nome}"
-                                loading="lazy"
-                                onclick="openLightbox('${product.id}')"
-                                onerror="this.onerror=null; this.src='https://placehold.co/600x600/FFFFFF/94A3B8?text=SEM+FOTO';"
-                                class="w-full h-full object-contain cursor-zoom-in group-hover:scale-[1.04] transition-transform duration-300"
-                            >
                         </div>
+                    `;
+                }).join('');
+            }
 
-                        <!-- Informações do Produto -->
-                        <div class="p-4 flex-1 flex flex-col justify-between gap-3.5 bg-white">
-                            <div>
-                                <div class="flex items-center justify-between gap-2">
-                                    <span class="text-[10px] font-semibold text-slate-400 tracking-wider uppercase truncate">
-                                        ${product.ref ? `REF: ${product.ref}` : product.aba}
-                                    </span>
-                                    <span class="text-[10px] font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md truncate max-w-[115px]">
-                                        ${product.aba}
-                                    </span>
-                                </div>
-
-                                <h2 onclick="openLightbox('${product.id}')" class="text-xs sm:text-sm font-semibold text-slate-800 leading-snug mt-1.5 line-clamp-2 cursor-pointer hover:text-slate-950 transition-colors">
-                                    ${product.nome}
-                                </h2>
-
-                                <div class="mt-2.5 flex items-baseline justify-between">
-                                    <span class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900">${product.precoTexto}</span>
-                                </div>
-                            </div>
-
-                            <!-- Grade de Estoque -->
-                            <div class="grid grid-cols-3 gap-1.5 pt-3 border-t border-slate-100">
-                                ${estoqueBadges}
-                            </div>
-                        </div>
-                    </article>
-                `;
-            }).join('');
+            modal.classList.remove('hidden');
         }
 
-        function selectCategory(category) {
-            state.onlyFavorites = false;
-            state.selectedCategory = category;
-            renderProducts();
+        function closeFavoritesReport() {
+            document.getElementById('favorites-modal').classList.add('hidden');
         }
 
-        function toggleFavoritesFilter() {
-            state.onlyFavorites = !state.onlyFavorites;
+        function clearAllFavorites() {
+            state.favorites = [];
+            localStorage.setItem('francal_catalog_favorites', '[]');
+            updateFloatingFavButton();
             renderProducts();
+            openFavoritesReport();
+        }
+
+        function copyFavoritesText() {
+            const favProducts = CATALOG_PRODUCTS.filter(p => state.favorites.includes(p.id));
+            if (favProducts.length === 0) return;
+
+            const linhas = favProducts.map(p => {
+                const cods = p.itens.map(i =>
+                    p.tipo === 'calcados'
+                        ? `${i.t}[${i.c} - ${i.q || 0}un]`
+                        : `${i.c}[${i.q || 0}un]`
+                ).join(', ');
+                return `• ${p.nome} (${p.precoTexto}) — ${cods}`;
+            });
+
+            const textoFinal = `SELEÇÃO CATÁLOGO FRANCAL:\n\n${linhas.join('\n')}`;
+            navigator.clipboard.writeText(textoFinal).then(() => {
+                const btn = document.getElementById('copy-fav-btn');
+                const originalText = btn.textContent;
+                btn.textContent = 'Copiado!';
+                setTimeout(() => { btn.textContent = originalText; }, 1800);
+            });
+        }
+
+        function openLightbox(id) {
+            const prod = CATALOG_PRODUCTS.find(p => p.id === id);
+            if (!prod) return;
+
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            const title = document.getElementById('lightbox-title');
+            const ref = document.getElementById('lightbox-ref');
+            const price = document.getElementById('lightbox-price');
+
+            img.classList.remove('zoomed');
+            document.getElementById('zoom-label').textContent = 'Zoom';
+
+            img.src = prod.imagem;
+            img.alt = prod.nome;
+            title.textContent = prod.nome;
+            ref.textContent = prod.ref ? `REF: ${prod.ref} • ${prod.aba}` : prod.aba;
+            price.textContent = prod.precoTexto;
+
+            modal.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            img.classList.remove('zoomed');
+            document.getElementById('zoom-label').textContent = 'Zoom';
+            modal.classList.add('hidden');
+        }
+
+        function toggleImageZoom() {
+            const img = document.getElementById('lightbox-img');
+            const label = document.getElementById('zoom-label');
+            img.classList.toggle('zoomed');
+            label.textContent = img.classList.contains('zoomed') ? 'Reduzir' : 'Zoom';
         }
 
         function resetAllFilters(event) {
             if (event) event.preventDefault();
             state.selectedCategory = 'TODOS';
-            state.onlyFavorites = false;
             state.searchQuery = '';
             state.tamMin = null;
             state.tamMax = null;
             state.precoMin = null;
             state.precoMax = null;
+            state.onlyFavorites = false;
 
             searchInput.value = '';
             clearSearchBtn.classList.add('hidden');
@@ -623,119 +766,19 @@
             renderProducts();
         }
 
-        function toggleFavorite(productId, event) {
-            if (event) event.stopPropagation();
-            const index = state.favorites.indexOf(productId);
-            if (index === -1) {
-                state.favorites.push(productId);
-            } else {
-                state.favorites.splice(index, 1);
-            }
-            localStorage.setItem('francal_catalog_favorites', JSON.stringify(state.favorites));
-            updateFloatingFavButton();
-            renderProducts();
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
         }
 
-        function updateFloatingFavButton() {
-            const btn = document.getElementById('floating-fav-btn');
-            const countEl = document.getElementById('floating-fav-count');
-            const total = state.favorites.length;
-
-            countEl.textContent = total;
-            btn.classList.toggle('hidden', total === 0);
-        }
-
-        const lightboxModal = document.getElementById('lightbox-modal');
-        const lightboxImg = document.getElementById('lightbox-img');
-        const lightboxTitle = document.getElementById('lightbox-title');
-        const lightboxRef = document.getElementById('lightbox-ref');
-        const lightboxPrice = document.getElementById('lightbox-price');
-        const zoomLabel = document.getElementById('zoom-label');
-
-        function openLightbox(productId) {
-            const product = CATALOG_PRODUCTS.find(p => p.id === productId);
-            if (!product) return;
-
-            lightboxImg.classList.remove('zoomed');
-            zoomLabel.textContent = 'Zoom';
-            lightboxImg.src = product.imagem;
-            lightboxImg.alt = product.nome;
-            lightboxTitle.textContent = product.nome;
-            lightboxRef.textContent = product.ref ? `REF: ${product.ref} • ${product.aba}` : product.aba;
-            lightboxPrice.textContent = product.precoTexto;
-
-            lightboxModal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeLightbox() {
-            lightboxModal.classList.add('hidden');
-            lightboxImg.classList.remove('zoomed');
-            document.body.style.overflow = '';
-        }
-
-        function toggleImageZoom() {
-            const isZoomed = lightboxImg.classList.toggle('zoomed');
-            zoomLabel.textContent = isZoomed ? 'Reduzir' : 'Zoom';
-        }
-
-        function openFavoritesReport() {
-            const modal = document.getElementById('favorites-modal');
-            const listEl = document.getElementById('favorites-report-list');
-            const favProducts = CATALOG_PRODUCTS.filter(p => state.favorites.includes(p.id));
-
-            if (favProducts.length === 0) {
-                listEl.innerHTML = `<p class="text-center text-slate-400 py-8">Nenhum item marcado como favorito ainda.</p>`;
-            } else {
-                listEl.innerHTML = favProducts.map(p => {
-                    const cods = p.itens.map(i => i.t ? `#${i.c} (Tam ${i.t})` : `#${i.c}`).join(', ');
-                    return `
-                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start justify-between gap-3">
-                            <div>
-                                <span class="text-[10px] font-semibold uppercase text-slate-400">${p.tipo.toUpperCase()} • ${p.aba}</span>
-                                <p class="font-semibold text-slate-900 mt-0.5">${p.nome}</p>
-                                <p class="text-[11px] text-slate-500 mt-1">Códs: ${cods}</p>
-                            </div>
-                            <span class="font-bold text-slate-900 shrink-0">${p.precoTexto}</span>
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            modal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeFavoritesReport() {
-            document.getElementById('favorites-modal').classList.add('hidden');
-            document.body.style.overflow = '';
-        }
-
-        function clearAllFavorites() {
-            state.favorites = [];
-            state.onlyFavorites = false;
-            localStorage.setItem('francal_catalog_favorites', '[]');
-            updateFloatingFavButton();
-            renderProducts();
-            closeFavoritesReport();
-        }
-
-        function copyFavoritesText() {
-            const favProducts = CATALOG_PRODUCTS.filter(p => state.favorites.includes(p.id));
-            if (favProducts.length === 0) return;
-
-            const linhas = favProducts.map(p => {
-                const cods = p.itens.map(i => i.t ? `#${i.c} (Tam ${i.t}: ${i.q}un)` : `#${i.c} (${i.q}un)`).join(' | ');
-                return `• ${p.nome} (${p.precoTexto}) — ${cods}`;
-            });
-
-            const textoFinal = `*ITENS SELECIONADOS - CATÁLOGO FRANCAL*\n\n` + linhas.join('\n');
-            navigator.clipboard.writeText(textoFinal).then(() => {
-                const btn = document.getElementById('copy-fav-btn');
-                const original = btn.textContent;
-                btn.textContent = 'Copiado!';
-                setTimeout(() => btn.textContent = original, 2000);
-            });
+        function escapeAttr(str) {
+            return String(str || '')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
         }
     </script>
 </body>
